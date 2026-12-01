@@ -14,13 +14,12 @@ Implemented algorithms (all written from scratch without external VRP/metaheuris
 
 ## Folder Structure
 - `data/benchmarks/`: CVRPLIB Augerat Set A instances (`A-n32-k5.vrp`, `A-n45-k6.vrp`, `A-n60-k9.vrp`, `A-n80-k10.vrp`).
-- `data/medidrone_seed6640.{csv,json}`: Team-specific MediDrone Istanbul instance (`seed = 6640`, last four digits of student ID `2366640`).
+- `data/medidrone_seed6640.{csv,json}`: Team-specific MediDrone Istanbul instance.
 - `data/tiny/`: Three tiny ground-truth instances (`tiny_n7.json`, `tiny_n8.json`, `tiny_n9.json`).
 - `src/`: Modular Python implementation (`instance.py`, `solution.py`, `exact_solver.py`, `clarke_wright.py`, `genetic_algorithm.py`, `tabu_search.py`, `experiments.py`, `plots.py`).
 - `results/`: Raw 10-seed CSV (`raw_runs.csv`), summary metrics (`summary.json`), and best routes (`best_solutions.json`).
 - `figures/`: All plots included in the report and presentation.
-- `2366640_CMP3005_Report.docx` / `2366640_CMP3005_Report.pdf`: Final report (with Appendix A and Appendix B).
-- `2366640_CMP3005_Presentation.pptx`: Oral defense slides.
+
 
 ## Requirements
 Python 3.10+ with `numpy`, `scipy`, and `matplotlib`:
