@@ -1,0 +1,441 @@
+{
+  "hardware": {
+    "cpu": "arm",
+    "system": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5"
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "tiny": {
+    "tiny-n7-k4": {
+      "n": 7,
+      "K": 4,
+      "Q": 65,
+      "exact_opt": 273,
+      "exact_time_ms": 1.35,
+      "cw_cost": 273,
+      "ga_best": 273,
+      "ga_opt_hits": 10,
+      "ts_best": 273,
+      "ts_opt_hits": 10
+    },
+    "tiny-n8-k5": {
+      "n": 8,
+      "K": 5,
+      "Q": 65,
+      "exact_opt": 377,
+      "exact_time_ms": 2.32,
+      "cw_cost": 377,
+      "ga_best": 377,
+      "ga_opt_hits": 10,
+      "ts_best": 377,
+      "ts_opt_hits": 10
+    },
+    "tiny-n9-k4": {
+      "n": 9,
+      "K": 4,
+      "Q": 65,
+      "exact_opt": 440,
+      "exact_time_ms": 5.13,
+      "cw_cost": 472,
+      "ga_best": 440,
+      "ga_opt_hits": 10,
+      "ts_best": 440,
+      "ts_opt_hits": 10
+    }
+  },
+  "benchmarks": {
+    "A-n32-k5": {
+      "n": 31,
+      "K": 5,
+      "Q": 100,
+      "bks": 784,
+      "budget_s": 10.0,
+      "CW": {
+        "cost": 842,
+        "gap_pct": 7.4,
+        "runtime_ms": 0.25,
+        "feasible": true,
+        "num_routes": 5
+      },
+      "GA": {
+        "best_cost": 784,
+        "mean_cost": 784.0,
+        "std_cost": 0.0,
+        "mean_runtime_s": 10.0,
+        "all_feasible": true,
+        "best_num_routes": 5,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 1254.8,
+        "best_gap_pct": 0.0,
+        "mean_gap_pct": 0.0
+      },
+      "TS": {
+        "best_cost": 784,
+        "mean_cost": 784.0,
+        "std_cost": 0.0,
+        "mean_runtime_s": 10.0,
+        "all_feasible": true,
+        "best_num_routes": 5,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 7184.5,
+        "best_gap_pct": 0.0,
+        "mean_gap_pct": 0.0
+      }
+    },
+    "A-n45-k6": {
+      "n": 44,
+      "K": 6,
+      "Q": 100,
+      "bks": 944,
+      "budget_s": 10.0,
+      "CW": {
+        "cost": 997,
+        "gap_pct": 5.61,
+        "runtime_ms": 0.78,
+        "feasible": false,
+        "num_routes": 7
+      },
+      "GA": {
+        "best_cost": 975,
+        "mean_cost": 1034.6,
+        "std_cost": 38.55,
+        "mean_runtime_s": 10.0,
+        "all_feasible": true,
+        "best_num_routes": 6,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 1419.1,
+        "best_gap_pct": 3.28,
+        "mean_gap_pct": 9.6
+      },
+      "TS": {
+        "best_cost": 944,
+        "mean_cost": 944.0,
+        "std_cost": 0.0,
+        "mean_runtime_s": 10.0,
+        "all_feasible": true,
+        "best_num_routes": 6,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 3598.2,
+        "best_gap_pct": 0.0,
+        "mean_gap_pct": 0.0
+      }
+    },
+    "A-n60-k9": {
+      "n": 59,
+      "K": 9,
+      "Q": 100,
+      "bks": 1354,
+      "budget_s": 15.0,
+      "CW": {
+        "cost": 1408,
+        "gap_pct": 3.99,
+        "runtime_ms": 0.6,
+        "feasible": true,
+        "num_routes": 9
+      },
+      "GA": {
+        "best_cost": 1362,
+        "mean_cost": 1385.2,
+        "std_cost": 15.7,
+        "mean_runtime_s": 15.0,
+        "all_feasible": true,
+        "best_num_routes": 9,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 1034.6,
+        "best_gap_pct": 0.59,
+        "mean_gap_pct": 2.3
+      },
+      "TS": {
+        "best_cost": 1360,
+        "mean_cost": 1365.8,
+        "std_cost": 5.41,
+        "mean_runtime_s": 15.0,
+        "all_feasible": true,
+        "best_num_routes": 9,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 2908.7,
+        "best_gap_pct": 0.44,
+        "mean_gap_pct": 0.87
+      }
+    },
+    "A-n80-k10": {
+      "n": 79,
+      "K": 10,
+      "Q": 100,
+      "bks": 1763,
+      "budget_s": 15.0,
+      "CW": {
+        "cost": 1840,
+        "gap_pct": 4.37,
+        "runtime_ms": 1.27,
+        "feasible": true,
+        "num_routes": 10
+      },
+      "GA": {
+        "best_cost": 1819,
+        "mean_cost": 1829.5,
+        "std_cost": 4.93,
+        "mean_runtime_s": 15.0,
+        "all_feasible": true,
+        "best_num_routes": 10,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 695.0,
+        "best_gap_pct": 3.18,
+        "mean_gap_pct": 3.77
+      },
+      "TS": {
+        "best_cost": 1766,
+        "mean_cost": 1785.6,
+        "std_cost": 13.34,
+        "mean_runtime_s": 15.0,
+        "all_feasible": true,
+        "best_num_routes": 10,
+        "best_cross_routes": 0,
+        "best_cross_edges": 0,
+        "mean_steps": 1648.0,
+        "best_gap_pct": 0.17,
+        "mean_gap_pct": 1.28
+      }
+    }
+  },
+  "medidrone": {
+    "P150": {
+      "budget_s": 15.0,
+      "CW": {
+        "cost": 20456.69,
+        "runtime_ms": 2.24,
+        "feasible": true,
+        "num_routes": 18,
+        "cross_routes": 11,
+        "cross_edges": 22
+      },
+      "GA": {
+        "best_cost": 19798.95700349106,
+        "mean_cost": 20066.52,
+        "std_cost": 209.06,
+        "mean_runtime_s": 15.0,
+        "all_feasible": true,
+        "best_num_routes": 17,
+        "best_cross_routes": 10,
+        "best_cross_edges": 20,
+        "mean_steps": 545.4
+      },
+      "TS": {
+        "best_cost": 19388.512574271765,
+        "mean_cost": 19405.22,
+        "std_cost": 20.31,
+        "mean_runtime_s": 15.01,
+        "all_feasible": true,
+        "best_num_routes": 17,
+        "best_cross_routes": 10,
+        "best_cross_edges": 20,
+        "mean_steps": 955.1
+      },
+      "overall_best_algo": "TS",
+      "overall_best_cost": 19388.51
+    },
+    "P0": {
+      "CW": {
+        "cost": 17156.69,
+        "num_routes": 18,
+        "cross_routes": 11,
+        "cross_edges": 22
+      },
+      "TS": {
+        "best_cost": 16408.294729931906,
+        "mean_cost": 16451.23,
+        "std_cost": 38.65,
+        "mean_runtime_s": 15.01,
+        "all_feasible": true,
+        "best_num_routes": 17,
+        "best_cross_routes": 10,
+        "best_cross_edges": 20,
+        "mean_steps": 969.0
+      }
+    }
+  },
+  "ga_ablation_a45": {
+    "standard_GA_5seeds": {
+      "best_cost": 1012,
+      "mean_cost": 1189.8,
+      "std_cost": 148.73,
+      "mean_runtime_s": 10.0,
+      "all_feasible": true,
+      "best_num_routes": 6,
+      "best_cross_routes": 0,
+      "best_cross_edges": 0,
+      "mean_steps": 1425.4,
+      "best_gap_pct": 7.2,
+      "mean_gap_pct": 26.04
+    },
+    "memetic_GA_10seeds": {
+      "best_cost": 975,
+      "mean_cost": 1034.6,
+      "std_cost": 38.55,
+      "mean_runtime_s": 10.0,
+      "all_feasible": true,
+      "best_num_routes": 6,
+      "best_cross_routes": 0,
+      "best_cross_edges": 0,
+      "mean_steps": 1419.1,
+      "best_gap_pct": 3.28,
+      "mean_gap_pct": 9.6
+    }
+  },
+  "wilcoxon": {
+    "A-n32-k5": {
+      "statistic": 0.0,
+      "p_value": 1.0
+    },
+    "A-n45-k6": {
+      "statistic": 0.0,
+      "p_value": 0.00195
+    },
+    "A-n60-k9": {
+      "statistic": 1.0,
+      "p_value": 0.00781
+    },
+    "A-n80-k10": {
+      "statistic": 0.0,
+      "p_value": 0.00195
+    },
+    "MediDrone-n100-P150": {
+      "statistic": 0.0,
+      "p_value": 0.00195
+    }
+  },
+  "scaling": {
+    "data": {
+      "n": [
+        20,
+        35,
+        50,
+        70,
+        90,
+        120,
+        150
+      ],
+      "ga_gen_ms": [
+        0.753,
+        1.313,
+        2.444,
+        6.357,
+        11.679,
+        16.98,
+        25.844
+      ],
+      "ts_delta_ms": [
+        0.575,
+        1.811,
+        3.555,
+        7.456,
+        12.04,
+        21.05,
+        33.257
+      ],
+      "ts_full_ms": [
+        4.469,
+        18.542,
+        45.807,
+        133.025,
+        251.149,
+        0.0,
+        0.0
+      ]
+    },
+    "loglog_slopes": {
+      "GA (1 generation, Split DP)": 1.875,
+      "TS (1 iter, O(1) delta eval)": 2.013,
+      "TS (1 iter, full O(n) re-eval)": 2.699
+    }
+  },
+  "sensitivity": {
+    "ts_tenure": {
+      "values": [
+        5,
+        10,
+        15,
+        25,
+        40
+      ],
+      "mean_gap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "best_gap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ga_mutation": {
+      "values": [
+        0.05,
+        0.1,
+        0.2,
+        0.35,
+        0.5
+      ],
+      "mean_gap": [
+        11.65,
+        15.15,
+        9.03,
+        15.02,
+        18.37
+      ],
+      "best_gap": [
+        3.28,
+        3.28,
+        2.97,
+        3.28,
+        3.28
+      ]
+    },
+    "ts_tenure_a80": {
+      "values": [
+        3,
+        8,
+        15,
+        25,
+        45
+      ],
+      "mean_gap": [
+        4.03,
+        3.51,
+        3.46,
+        2.55,
+        2.46
+      ],
+      "best_gap": [
+        4.03,
+        1.64,
+        3.4,
+        2.55,
+        1.08
+      ]
+    }
+  }
+}

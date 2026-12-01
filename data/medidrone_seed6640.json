@@ -1,0 +1,920 @@
+{
+  "name": "MediDrone-n100-seed6640",
+  "seed": 6640,
+  "n": 100,
+  "Q": 100,
+  "K": 18,
+  "P": 150.0,
+  "total_demand": 1648,
+  "nodes": [
+    {
+      "id": 0,
+      "x": 500.0,
+      "y": 500.0,
+      "demand": 0,
+      "side": "AS",
+      "cluster": -1,
+      "role": "depot"
+    },
+    {
+      "id": 1,
+      "x": 142.1,
+      "y": 148.12,
+      "demand": 22,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 2,
+      "x": 213.13,
+      "y": 211.8,
+      "demand": 29,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 3,
+      "x": 68.07,
+      "y": 137.35,
+      "demand": 29,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 4,
+      "x": 67.85,
+      "y": 271.49,
+      "demand": 26,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 5,
+      "x": 122.57,
+      "y": 79.19,
+      "demand": 22,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 6,
+      "x": 148.15,
+      "y": 187.83,
+      "demand": 24,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 7,
+      "x": 94.66,
+      "y": 192.21,
+      "demand": 29,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 8,
+      "x": 159.73,
+      "y": 98.41,
+      "demand": 1,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 9,
+      "x": 97.0,
+      "y": 203.87,
+      "demand": 10,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 10,
+      "x": 114.63,
+      "y": 242.51,
+      "demand": 9,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 11,
+      "x": 40.51,
+      "y": 234.81,
+      "demand": 20,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 12,
+      "x": 139.36,
+      "y": 256.11,
+      "demand": 16,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 13,
+      "x": 77.46,
+      "y": 238.07,
+      "demand": 5,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 14,
+      "x": 218.04,
+      "y": 261.61,
+      "demand": 27,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 15,
+      "x": 53.09,
+      "y": 151.51,
+      "demand": 21,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 16,
+      "x": 93.82,
+      "y": 230.22,
+      "demand": 14,
+      "side": "EU",
+      "cluster": 1,
+      "role": "clustered"
+    },
+    {
+      "id": 17,
+      "x": 281.77,
+      "y": 584.07,
+      "demand": 30,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 18,
+      "x": 330.4,
+      "y": 516.83,
+      "demand": 28,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 19,
+      "x": 277.13,
+      "y": 521.88,
+      "demand": 23,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 20,
+      "x": 304.17,
+      "y": 570.3,
+      "demand": 6,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 21,
+      "x": 256.81,
+      "y": 625.44,
+      "demand": 2,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 22,
+      "x": 284.29,
+      "y": 544.63,
+      "demand": 29,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 23,
+      "x": 271.37,
+      "y": 658.08,
+      "demand": 8,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 24,
+      "x": 351.54,
+      "y": 539.39,
+      "demand": 9,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 25,
+      "x": 358.88,
+      "y": 533.88,
+      "demand": 26,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 26,
+      "x": 231.87,
+      "y": 606.99,
+      "demand": 16,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 27,
+      "x": 286.04,
+      "y": 605.82,
+      "demand": 22,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 28,
+      "x": 360.35,
+      "y": 588.41,
+      "demand": 25,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 29,
+      "x": 482.67,
+      "y": 476.13,
+      "demand": 10,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 30,
+      "x": 325.37,
+      "y": 664.35,
+      "demand": 17,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 31,
+      "x": 256.11,
+      "y": 589.74,
+      "demand": 24,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 32,
+      "x": 255.26,
+      "y": 487.03,
+      "demand": 7,
+      "side": "EU",
+      "cluster": 2,
+      "role": "clustered"
+    },
+    {
+      "id": 33,
+      "x": 87.89,
+      "y": 835.78,
+      "demand": 26,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 34,
+      "x": 250.96,
+      "y": 858.74,
+      "demand": 17,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 35,
+      "x": 196.15,
+      "y": 820.98,
+      "demand": 18,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 36,
+      "x": 243.85,
+      "y": 838.52,
+      "demand": 1,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 37,
+      "x": 103.05,
+      "y": 813.24,
+      "demand": 13,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 38,
+      "x": 234.87,
+      "y": 784.28,
+      "demand": 23,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 39,
+      "x": 230.82,
+      "y": 890.56,
+      "demand": 18,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 40,
+      "x": 159.97,
+      "y": 830.58,
+      "demand": 20,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 41,
+      "x": 179.5,
+      "y": 802.89,
+      "demand": 22,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 42,
+      "x": 210.62,
+      "y": 827.96,
+      "demand": 18,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 43,
+      "x": 303.27,
+      "y": 875.77,
+      "demand": 26,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 44,
+      "x": 273.77,
+      "y": 825.69,
+      "demand": 20,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 45,
+      "x": 241.15,
+      "y": 799.07,
+      "demand": 27,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 46,
+      "x": 105.6,
+      "y": 815.12,
+      "demand": 10,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 47,
+      "x": 250.62,
+      "y": 857.98,
+      "demand": 25,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 48,
+      "x": 195.96,
+      "y": 912.36,
+      "demand": 6,
+      "side": "EU",
+      "cluster": 3,
+      "role": "clustered"
+    },
+    {
+      "id": 49,
+      "x": 828.32,
+      "y": 170.67,
+      "demand": 23,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 50,
+      "x": 896.43,
+      "y": 172.01,
+      "demand": 4,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 51,
+      "x": 751.17,
+      "y": 109.88,
+      "demand": 8,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 52,
+      "x": 811.44,
+      "y": 253.29,
+      "demand": 10,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 53,
+      "x": 866.81,
+      "y": 144.17,
+      "demand": 15,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 54,
+      "x": 869.26,
+      "y": 128.47,
+      "demand": 8,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 55,
+      "x": 819.76,
+      "y": 75.51,
+      "demand": 14,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 56,
+      "x": 819.88,
+      "y": 163.7,
+      "demand": 24,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 57,
+      "x": 812.49,
+      "y": 275.22,
+      "demand": 20,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 58,
+      "x": 854.02,
+      "y": 187.12,
+      "demand": 10,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 59,
+      "x": 812.84,
+      "y": 175.23,
+      "demand": 5,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 60,
+      "x": 906.44,
+      "y": 91.01,
+      "demand": 17,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 61,
+      "x": 823.58,
+      "y": 139.22,
+      "demand": 11,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 62,
+      "x": 777.77,
+      "y": 195.83,
+      "demand": 27,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 63,
+      "x": 893.3,
+      "y": 95.77,
+      "demand": 17,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 64,
+      "x": 828.01,
+      "y": 70.21,
+      "demand": 12,
+      "side": "AS",
+      "cluster": 4,
+      "role": "clustered"
+    },
+    {
+      "id": 65,
+      "x": 708.3,
+      "y": 564.02,
+      "demand": 27,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 66,
+      "x": 647.65,
+      "y": 696.47,
+      "demand": 22,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 67,
+      "x": 639.8,
+      "y": 739.15,
+      "demand": 29,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 68,
+      "x": 738.13,
+      "y": 684.19,
+      "demand": 23,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 69,
+      "x": 656.5,
+      "y": 666.67,
+      "demand": 28,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 70,
+      "x": 728.41,
+      "y": 662.25,
+      "demand": 3,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 71,
+      "x": 748.88,
+      "y": 663.77,
+      "demand": 1,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 72,
+      "x": 753.78,
+      "y": 767.75,
+      "demand": 23,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 73,
+      "x": 710.26,
+      "y": 655.43,
+      "demand": 21,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 74,
+      "x": 609.55,
+      "y": 639.77,
+      "demand": 27,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 75,
+      "x": 696.31,
+      "y": 714.15,
+      "demand": 28,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 76,
+      "x": 768.25,
+      "y": 761.27,
+      "demand": 15,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 77,
+      "x": 729.44,
+      "y": 607.82,
+      "demand": 24,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 78,
+      "x": 651.78,
+      "y": 633.93,
+      "demand": 9,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 79,
+      "x": 729.79,
+      "y": 722.49,
+      "demand": 22,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 80,
+      "x": 630.5,
+      "y": 560.23,
+      "demand": 3,
+      "side": "AS",
+      "cluster": 5,
+      "role": "clustered"
+    },
+    {
+      "id": 81,
+      "x": 652.97,
+      "y": 184.24,
+      "demand": 29,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 82,
+      "x": 288.64,
+      "y": 759.14,
+      "demand": 21,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 83,
+      "x": 479.75,
+      "y": 744.5,
+      "demand": 5,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 84,
+      "x": 475.8,
+      "y": 909.07,
+      "demand": 20,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 85,
+      "x": 548.93,
+      "y": 620.44,
+      "demand": 10,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 86,
+      "x": 198.23,
+      "y": 883.52,
+      "demand": 3,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 87,
+      "x": 169.46,
+      "y": 886.04,
+      "demand": 13,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 88,
+      "x": 640.87,
+      "y": 417.17,
+      "demand": 4,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 89,
+      "x": 389.32,
+      "y": 879.62,
+      "demand": 3,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 90,
+      "x": 651.36,
+      "y": 601.93,
+      "demand": 9,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 91,
+      "x": 983.64,
+      "y": 60.06,
+      "demand": 3,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 92,
+      "x": 729.45,
+      "y": 253.15,
+      "demand": 21,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 93,
+      "x": 614.9,
+      "y": 389.16,
+      "demand": 10,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 94,
+      "x": 744.72,
+      "y": 783.52,
+      "demand": 25,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 95,
+      "x": 429.32,
+      "y": 892.55,
+      "demand": 24,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 96,
+      "x": 923.98,
+      "y": 979.78,
+      "demand": 12,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 97,
+      "x": 650.57,
+      "y": 783.53,
+      "demand": 8,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 98,
+      "x": 853.28,
+      "y": 612.5,
+      "demand": 8,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 99,
+      "x": 298.12,
+      "y": 260.52,
+      "demand": 13,
+      "side": "EU",
+      "cluster": 0,
+      "role": "uniform_random"
+    },
+    {
+      "id": 100,
+      "x": 654.41,
+      "y": 289.79,
+      "demand": 1,
+      "side": "AS",
+      "cluster": 0,
+      "role": "uniform_random"
+    }
+  ]
+}
